@@ -1,0 +1,12 @@
+.input {
+  width: 100%;
+  padding: 0.625rem;
+  border: 1px solid var(--cor-divisor);
+  border-radius: 4px;
+  font-family: var(--fonte-padrao);
+  font-size: 1rem;
+}
+.input:focus {
+  outline: none;
+  border-color: var(--cor-primaria-clara);
+}

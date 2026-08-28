@@ -1,0 +1,30 @@
+.formularioContainer {
+  background-color: #ffffff;
+  padding: 1.25rem; /* 20px */
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.titulo {
+  color: var(--cor-primaria);
+  margin-bottom: 1rem;
+}
+
+/* Classe solicitada para dar quebra de linha e espaçamento */
+.pularLinha {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1.25rem; /* Pula a linha dando um espaço de 20px */
+}
+
+.label {
+  color: var(--cor-texto-secundario);
+  margin-bottom: 0.3125rem; /* Espaço pequeno entre o título do campo e o input */
+  font-weight: bold;
+}
+
+.alinharBotao {
+  display: flex;
+  justify-content: flex-end; /* Joga o botão para a direita, como no seu design */
+  margin-top: 1.5rem;
+}

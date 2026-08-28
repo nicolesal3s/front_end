@@ -1,0 +1,19 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--fonte-padrao);
+  background-color: var(--cor-fundo-tela);
+  height: 100vh;
+  width: 100vw;
+  min-width: 25rem;
+  
+}
+.pularLinha {
+  display: block;
+  margin-bottom: 0.8rem;
+  height: 3vh;
+}

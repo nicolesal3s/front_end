@@ -1,0 +1,62 @@
+.listaContainer {
+  background-color: #ffffff;
+  padding: 1.25rem; /* 20px */
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  }
+  
+  
+  .titulo {
+  color: var(--cor-primaria);
+  margin-bottom: 1.25rem;
+  }
+  
+  
+  .buscaContainer {
+  margin-bottom: 1.25rem;
+  }
+  
+  
+  .tabela {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  }
+  
+  
+  .tabela th, .tabela td {
+  padding: 0.625rem; /* 10px */
+  border-bottom: 1px solid var(--cor-divisor);
+  }
+  
+  
+  .tabela th {
+  border-bottom: 2px solid var(--cor-divisor);
+  color: var(--cor-texto-secundario);
+  font-weight: bold;
+  }
+  
+  
+  /* Estilo delicado para os botões de ação (Editar/Excluir) na tabela */
+  .actionButton {
+    margin-right: 0.625rem;
+    cursor: pointer;
+    background: none;
+    border: none;
+    color: var(--cor-primaria);
+    transition: filter 0.3s ease;
+    
+    /* Adições para alinhar os ícones */
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .actionButton:hover {
+  filter: brightness(0.8);
+  }
+  
+  
+  .btnExcluir {
+  color: var(--cor-erro);
+  }
